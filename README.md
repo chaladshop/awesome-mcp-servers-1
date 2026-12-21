@@ -581,3 +581,9 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[oatpp-mcp](https://github.com/oatpp/oatpp-mcp)** - Anthropic's Model Context Protocol implementation for Oat++
 - **[centralmind/gateway](https://github.com/centralmind/gateway)** - CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server
 - **[ToolHive](https://github.com/Stacklok/toolhive)** - A lightweight utility designed to simplify the deployment and management of MCP servers, ensuring ease of use, consistency, and security through containerization
+- [reelpack](https://github.com/chaladshop/reelpack) - Local-first FFmpeg short-video packager (0.5s cover, `-16 LUFS`, QA contact sheets) stdio MCP server.
+- [mcp-doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency stdio MCP latency benchmarker, schema validator & repo auditor MCP server.
+- [llm-budget-guard](https://github.com/chaladshop/llm-budget-guard) - Fail-closed LLM spend guard & free-endpoint probe MCP server.
+- [prompt-diff](https://github.com/chaladshop/prompt-diff) - Deterministic prompt regression & monthly USD token-cost diff MCP server.
+- [llms-txt-gen](https://github.com/chaladshop/llms-txt-gen) - `llms.txt` generator & live 0-100 AEO readiness auditor MCP server.
+- [webhook-replay](https://github.com/chaladshop/webhook-replay) - Local Stripe/GitHub/HMAC webhook signature signer, verifier & replay MCP server.
