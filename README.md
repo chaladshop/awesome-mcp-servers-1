@@ -24,6 +24,7 @@
 
 These servers aim to demonstrate MCP features and the TypeScript and Python SDKs.
 
+- [agent-vault-kit](https://github.com/chaladshop/agent-vault-kit) - Local-first zero-dependency Python stdio MCP server & CLI for offline RFC 6238 TOTP 2FA codes, PBKDF2-SHA256 hashing, human persona generation, and multi-format browser cookie parsing.
 - **[Everything](https://github.com/modelcontextprotocol/servers/blob/main/src/everything)** - Reference / test server with prompts, resources, and tools
 - **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Web content fetching and conversion for efficient LLM usage
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** - Secure file operations with configurable access controls
